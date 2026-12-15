@@ -60,7 +60,7 @@ def run(question: str, max_steps: int = 6) -> Verdict:
 
 
 if __name__ == "__main__":
-    q = sys.argv[1] if len(sys.argv) > 1 else "Is TCS more profitable than Infosys right now?"
+    q = sys.argv[1] if len(sys.argv) > 1 else "Is HDFC bank more profitable than ICICI bank right now?"
     print(f"Q: {q}")
     answer = run(q)
     print(answer.model_dump_json(indent=2))
