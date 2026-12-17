@@ -1,11 +1,11 @@
-# Week 1 Reflection: LLM Performance and Analysis
+# Week 1: LLM Performance and Analysis
 
-### What the LLM Got Right
-- **Structured Output Compliance**: Highly reliable in formatting its final answer to match the exact `Verdict` Pydantic schema.
-- **Tool Orchestration & Flow**: Sequentially called `get_ratios` for TCS and Infosys to correctly compare profitability metrics.
-- **Accurate Mathematical Comparisons**: Correctly compared margins and calculated the profitability based on actual tool numbers.
+What the LLM Got Right
+- Structured Output Compliance: Highly reliable in formatting its final answer to match the exact `Verdict`.
+- Tool & Flow: Sequentially called `get_ratios` for TCS and Infosys to correctly compare profitability metrics.
+- Accurate Mathematical Comparisons: Correctly compared margins and calculated the profitability based on actual tool numbers.
 
-### Where the LLM Guessed or Got Something Wrong
-- **Missing Tool Handling**: Initially failed to handle cases where tools returned a NotImplementedError.
-- **No-Data Fallbacks**: Acted completely dependent on raw tools, unable to proceed if metrics were missing.
-- **API Constraint Vulnerabilities**: Highly vulnerable to missing fields (e.g. None values) returned from raw APIs like yfinance.
+Where the LLM Guessed or Got Something Wrong
+- Missing Tool Handling: Initially failed to handle cases where tools returned a NotImplementedError.
+- No-Data Fallbacks: Acted completely dependent on raw tools, unable to proceed if metrics were missing.
+- API Constraint Vulnerabilities: Highly vulnerable to missing fields (e.g. None values) returned from raw APIs like yfinance thus needing very detailed prompt or repeated attempts to get right.
